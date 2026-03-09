@@ -14,3 +14,10 @@ const setObjectToLS = () => {
     const objString = JSON.stringify(obj);
     localStorage.setItem('obj',objString)
 }
+
+const getObjectFromLS = () => {
+    const objString = localStorage.getItem("obj");
+    const obj = JSON.parse(objString)
+    console.log(obj);
+    // console.log(obj.Age);
+}
