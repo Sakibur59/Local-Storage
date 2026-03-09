@@ -8,3 +8,9 @@ const getDataFromLS = () => {
     const number = localStorage.getItem('number');
     console.log("Data from Local Storage: " ,number);
 }
+
+const setObjectToLS = () => {
+    const obj = {name:"Sakbur" , Age:23};
+    const objString = JSON.stringify(obj);
+    localStorage.setItem('obj',objString)
+}
