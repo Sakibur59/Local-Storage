@@ -3,3 +3,8 @@ const addDataToLS = ()=>{
     console.log(number);
     localStorage.setItem('number',number);
 }
+
+const getDataFromLS = () => {
+    const number = localStorage.getItem('number');
+    console.log("Data from Local Storage: " ,number);
+}
